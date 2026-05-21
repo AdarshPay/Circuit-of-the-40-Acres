@@ -1,0 +1,152 @@
+[
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdaudio.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdbulk.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdcdc.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdcdesc.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdcomp.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdconfig.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbddfu-rt.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdenum.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdhandler.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdhid.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdhidgamepad.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdhidkeyb.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdhidmouse.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/device/usbdmsc.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/host/usbhaudio.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/host/usbhhid.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/host/usbhhidkeyboard.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/host/usbhhidmouse.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/host/usbhhub.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/host/usbhmsc.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/host/usbhostenum.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/host/usbhscsi.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/usbbuffer.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/usbdesc.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/usbdma.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/usbkeyboardmap.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/usbmode.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/usbringbuf.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/usbtick.c"
+   },
+   {
+      "directory" : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/ccs/Debug",
+      "command"   : "clang++ -I\"C:/ti/ti-cgt-arm_20.2.7.LTS/include\" -I\"C:/ti/TivaWare_C_Series-2.2.0.295\" -Dccs=\"ccs\" -DPART_TM4C1230C3PM -xc",
+      "file"      : "C:/ti/TivaWare_C_Series-2.2.0.295/usblib/usbulpi.c"
+   }
+]
